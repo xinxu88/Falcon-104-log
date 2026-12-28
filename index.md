@@ -13,12 +13,12 @@ A running log of my winter-to-spring restoration project. Updated as I go!
 ### Update #1 — Cleaning Up the Normandy Wheelset
 Step #1 of the Falcon 104 build is sourcing a wheelset. I had an old Normandy set sitting in the basement, dirty and rusty. I started with the front wheel, gave it a proper bath, and hit the chrome rim with steel wool—it came out really nicely. I know the original 104 came with higher-end aluminum wheels, but I’m happy to rescue another classic wheelset and put it back on the road.
 
-![After hitting the chrome rim with steel wool](images/IMG_7916.JPG)
+![After hitting the chrome rim with steel wool](images/IMG_7916.jpg)
 
 
 ---
 
-### Merry Christmas!
+### Original Post — Merry Christmas!
 Santa dropped this off early—well, sort of. It didn't come down the chimney, and I had to drive two hours to get it.
 
 I’ve always wanted an Eddy Merckx, and I’m finally close! This is a British-made Falcon Giro d’Italia (Model 104), the second-tier model in Falcon’s lineup. No original Campy group, but with Sugino Maxy cranks, Weinmann brakes, Shimano shifters, and SunTour derailleurs, it’s going to look great after a proper restoration. It is going to be my next bike project for the warmer days.
