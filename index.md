@@ -29,3 +29,7 @@ I’ve always wanted an Eddy Merckx, and I’m finally close! This is a British-
 ![Pryma Saddle](images/Falcon104_FBMP_6.jpg)
 ![Sugino Maxy Crankset](images/Falcon104_FBMP_9.jpg)
 ![Giro d'Italia](images/IMG_7906.jpg)
+
+
+## References
+{% include reference-groups.html %}

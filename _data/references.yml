@@ -1,0 +1,22 @@
+- category: "Falcon & Merckx Catalog Archives"
+  summary: "Scanned brochures, leaflets, and downloadable PDFs."
+  items:
+    - title: "Ebykr: Falcon in Print (1956–1986)"
+      url: "https://ebykr.com/falcon-in-print-catalogs-and-leaflets-1956-to-1986/"
+      description: "High-resolution, page-by-page scans of British Falcon brochures, including the 1972 and 1973 catalogs."
+    - title: "Ebykr: Eddy Merckx in Print (1973–1990)"
+      url: "https://ebykr.com/eddy-merckx-in-print-catalog-pages-1973-to-1990/"
+      description: "Licensed 1970s Falcon-built Merckx pages alongside later Belgian factory catalogs."
+    - title: "Retrobike UK: Falcon Catalogues Archive"
+      url: "https://www.retrobike.co.uk/archive/categories/falcon-catalogues.21/"
+      description: "Community archive of downloadable PDFs covering 1960 through the 1990s."
+
+- category: "Photo Directories & Restoration Notes"
+  summary: "Image indices and enthusiast reference pages."
+  items:
+    - title: "Mark Bulgier’s 1974 Falcon Catalog Directory"
+      url: "http://bulgier.net/pics/bike/Catalogs/Falcon-74/"
+      description: "Directory of individual JPEG scans from the 1974 Falcon catalog."
+    - title: "Falcon Black Diamond Restoration: Catalogues Index"
+      url: "https://falconrestorebike.wordpress.com/catalogues/"
+      description: "Enthusiast reference page listing original UK Falcon brochures, price lists, and model details."
