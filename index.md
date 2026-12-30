@@ -25,7 +25,7 @@ I’ve always wanted an Eddy Merckx, and I’m finally close! This is a British-
 
 ![From Santa](images/IMG_7897.jpg)
 ![Falcon Giro d'Italia before restoration](images/IMG_7898.jpg)
-![Reynold 531 Frameset](images/Falcon104_FBMP_8.jpg.jpg)
+![Reynold 531 Frameset](images/Falcon104_FBMP_8.jpg)
 ![Pryma Saddle](images/Falcon104_FBMP_6.jpg)
 ![Sugino Maxy Crankset](images/Falcon104_FBMP_9.jpg)
 ![Giro d'Italia](images/IMG_7906.jpg)
