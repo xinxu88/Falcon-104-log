@@ -13,7 +13,7 @@ A running log of my winter-to-spring restoration project. Updated as I go!
 ### Update #1 — Cleaning Up the Normandy Wheelset
 Step #1 of the Falcon 104 build is sourcing a wheelset. I had an old Normandy set sitting in the basement, dirty and rusty. I started with the front wheel, gave it a proper bath, and hit the chrome rim with steel wool—it came out really nicely. I know the original 104 came with higher-end aluminum wheels, but I’m happy to rescue another classic wheelset and put it back on the road.
 
-![After hitting the chrome rim with steel wool](images/IMG_7916.jpg)
+![After hitting the chrome rim with steel wool](images/IMG_7916.jpg "front wheel with Normandy Hub")
 
 
 ---
@@ -25,10 +25,10 @@ I’ve always wanted an Eddy Merckx, and I’m finally close! This is a British-
 
 ![From Santa](images/IMG_7897.jpg)
 ![Falcon Giro d'Italia before restoration](images/IMG_7898.jpg)
-![Reynold 531 Frameset](images/Falcon104_FBMP_8.jpg)
-![Pryma Saddle](images/Falcon104_FBMP_6.jpg)
-![Sugino Maxy Crankset](images/Falcon104_FBMP_9.jpg)
-![Giro d'Italia](images/IMG_7906.jpg)
+![Reynold 531 Frameset](images/Falcon104_FBMP_8.jpg "Reynolds 531 Frameset")
+![Pryma Saddle](images/Falcon104_FBMP_6.jpg "Pryma Saddle")
+![Sugino Maxy Crankset](images/Falcon104_FBMP_9.jpg "Sugino Maxy Crankset")
+![Giro d'Italia](images/IMG_7906.jpg "Falcon Giro d'Italia")
 
 
 ## References
